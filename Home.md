@@ -1,3 +1,3 @@
-Welcome to the jane wiki!
+*Welcome to the jane wiki!
 
-test**ok
+test\*ok
